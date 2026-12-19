@@ -1,0 +1,14 @@
+name = "kiln-academy"
+main = "worker.ts"
+compatibility_date = "2025-01-01"
+
+# Serve the built front end (static export or Vite build output) from the same Worker.
+[assets]
+directory = "../out"
+binding = "ASSETS"
+not_found_handling = "single-page-application"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "kiln-db"
+database_id = "REPLACE_WITH_YOUR_D1_DATABASE_ID"
